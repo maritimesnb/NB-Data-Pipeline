@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T085719Z",
+  "fetched_at": "2027-01-02T160829Z",
   "stations": {
     "01AK007": {
       "type": "FeatureCollection",
@@ -18005,7 +18005,7 @@
           "id": "01AK007.2026-12-05T15:45:00Z"
         }
       ],
-      "numberMatched": 8711,
+      "numberMatched": 8801,
       "numberReturned": 720,
       "links": [
         {
@@ -18039,7 +18039,7 @@
           "href": "https://api.weather.gc.ca/collections/hydrometric-realtime"
         }
       ],
-      "timeStamp": "2027-01-02T08:57:19.664166Z"
+      "timeStamp": "2027-01-02T16:08:29.681510Z"
     },
     "01AJ010": {
       "type": "FeatureCollection",
@@ -36045,7 +36045,7 @@
           "id": "01AJ010.2026-12-05T16:10:00Z"
         }
       ],
-      "numberMatched": 8672,
+      "numberMatched": 8762,
       "numberReturned": 720,
       "links": [
         {
@@ -36079,7 +36079,7 @@
           "href": "https://api.weather.gc.ca/collections/hydrometric-realtime"
         }
       ],
-      "timeStamp": "2027-01-02T08:57:20.365995Z"
+      "timeStamp": "2027-01-02T16:08:30.324890Z"
     },
     "01AK001": {
       "type": "FeatureCollection",
@@ -54085,7 +54085,7 @@
           "id": "01AK001.2026-12-05T15:55:00Z"
         }
       ],
-      "numberMatched": 8683,
+      "numberMatched": 8779,
       "numberReturned": 720,
       "links": [
         {
@@ -54119,7 +54119,7 @@
           "href": "https://api.weather.gc.ca/collections/hydrometric-realtime"
         }
       ],
-      "timeStamp": "2027-01-02T08:57:20.583883Z"
+      "timeStamp": "2027-01-02T16:08:30.703487Z"
     },
     "01AQ001": {
       "type": "FeatureCollection",
@@ -72125,7 +72125,7 @@
           "id": "01AQ001.2026-12-05T15:55:00Z"
         }
       ],
-      "numberMatched": 8665,
+      "numberMatched": 8755,
       "numberReturned": 720,
       "links": [
         {
@@ -72159,7 +72159,7 @@
           "href": "https://api.weather.gc.ca/collections/hydrometric-realtime"
         }
       ],
-      "timeStamp": "2027-01-02T08:57:21.399080Z"
+      "timeStamp": "2027-01-02T16:08:31.894654Z"
     },
     "01AP004": {
       "type": "FeatureCollection",
@@ -90165,7 +90165,7 @@
           "id": "01AP004.2026-12-05T15:55:00Z"
         }
       ],
-      "numberMatched": 8683,
+      "numberMatched": 8779,
       "numberReturned": 720,
       "links": [
         {
@@ -90199,7 +90199,7 @@
           "href": "https://api.weather.gc.ca/collections/hydrometric-realtime"
         }
       ],
-      "timeStamp": "2027-01-02T08:57:21.676231Z"
+      "timeStamp": "2027-01-02T16:08:32.225721Z"
     }
   }
 }
